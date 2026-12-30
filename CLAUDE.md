@@ -15,6 +15,7 @@ An MCP server that lets Claude read school emails and add important dates to a c
 - Use plan mode for changes touching more than one file.
 - My servers run in my own terminals. Don't start or stop them; tell me when to test.
 - Git: don't commit unless I ask. Commit on a feature branch, never on main. Never push without asking.
+- CI: .github/workflows/tests.yml runs pytest on push and PR to main against a Postgres 18 service (database school_calendar_test).
 
 ## Commands
 - Activate venv: source .venv/bin/activate
