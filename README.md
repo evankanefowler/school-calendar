@@ -1,5 +1,7 @@
 # school-calendar
 
+[![Tests](https://github.com/evankanefowler/school-calendar/actions/workflows/tests.yml/badge.svg)](https://github.com/evankanefowler/school-calendar/actions/workflows/tests.yml)
+
 An MCP server that lets Claude read school emails and add the important dates to a Postgres calendar. It is written in Python with the MCP Python SDK (2.3.0). The design treats every email as untrusted input. Only one tool can write to the database, each input is checked before it is saved, and the repo includes an email built to test prompt injection.
 
 > All data is fictional. The five sample emails, their senders and their school are made up.
